@@ -1,0 +1,1 @@
+window.PARTORA_CONFIG={url:'https://YOUR_PROJECT.supabase.co',key:'YOUR_PUBLIC_ANON_OR_PUBLISHABLE_KEY'};
