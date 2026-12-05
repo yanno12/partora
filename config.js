@@ -1,1 +1,1 @@
-window.PARTORA_CONFIG={url:'https://YOUR_PROJECT.supabase.co',key:'YOUR_PUBLIC_ANON_OR_PUBLISHABLE_KEY'};
+window.PARTORA_CONFIG={url:'https://nblwigwuzwbkujzesvqj.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5ibHdpZ3d1endia3VqemVzdnFqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0MzY5MTYsImV4cCI6MjExMjAxMjkxNn0.SnLf_oqVonhQ9HC8EMBasfAbVNZWbP7bIfHTymaqoLU'};
