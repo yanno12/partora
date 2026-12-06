@@ -1,0 +1,3 @@
+self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+self.addEventListener('push',e=>{e.waitUntil((async()=>{const p=e.data.json();try{if(self.navigator.setAppBadge)await self.navigator.setAppBadge(p.count)}catch{} await self.registration.showNotification('Partora',{body:'Nouveau message / New message',icon:'/assets/icon-v2-192.png',tag:'partora-'+p.id,data:{id:p.id}})})())});
+self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.openWindow('/?notice='+encodeURIComponent(e.notification.data.id)))});
