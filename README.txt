@@ -1,0 +1,1 @@
+Back up repository. Replace app.js, index.html, homepage.css, homepage.js; merge assets/brands into assets. No SQL. Brand images are crops of approved mockup, not official vector artwork. Offers reflect current search (up to 100 parts). Category images are illustrative. Test both languages and sales portal.
