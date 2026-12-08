@@ -5,3 +5,34 @@ body:has(.pt-home){background:#202422;color:#fff}header img{object-fit:contain!i
 
 
 body header{display:grid!important;grid-template-columns:minmax(145px,220px) minmax(140px,1fr) auto auto auto;gap:10px!important;background:#202422!important;color:white!important;padding:10px 4% 0!important;align-items:center}body header>img{width:100%!important;max-width:220px!important;height:auto!important;object-fit:contain!important;padding:0!important}#pt-header-search form{display:flex;margin:0;padding:0;background:none;gap:0}#pt-header-search input{min-width:0;border-radius:9px 0 0 9px}#pt-header-search button{border-radius:0 9px 9px 0}body header #nav{justify-content:flex-end}body header #nav .pt-main{display:none}body header #nav .pt-main:nth-child(2){display:block}body header #nav button,body header #language,body header #partora-notice button{color:white!important;background:transparent!important}body header .pt-menu{background:#292e2b!important;color:white!important;max-height:65vh;overflow:auto}body header .pt-menu button{color:white!important;background:transparent!important}body header summary:hover{background:#414743!important}#pt-subnav{grid-column:1/-1;display:flex;justify-content:space-around;align-items:center;gap:8px;background:#f6f5f1;color:#202422;padding:7px;border-radius:8px 8px 0 0}#pt-subnav>button{background:transparent;color:#202422;padding:9px}#pt-subnav>button[aria-current]{background:#c2410c;color:white}#pt-subnav details{flex-shrink:0}#pt-subnav .pt-menu button{display:block;width:100%;text-align:left} .pt-home .trust{background:#292e2b!important;color:white!important;display:grid;grid-template-columns:repeat(4,1fr);padding:14px;gap:10px}.pt-home .trust>div{display:flex;align-items:center;gap:12px;border-right:1px solid #626864;padding:0 10px}.pt-home .trust>div:last-child{border:0}.pt-home .trust svg{flex-shrink:0}.pt-home .trust small{display:block;font-weight:400;color:#eee}.pt-home .pt-bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pt-home .pt-bottom section{margin:0;min-height:190px;padding:24px 38% 24px 24px;color:white!important;background-color:#202422;background-repeat:no-repeat;background-position:right center;background-size:auto 85%}.pt-home .pt-bottom .pt-promo-banner{background-color:#c2410c;background-image:linear-gradient(90deg,#c2410c 48%,transparent 80%),url(assets/promo-art.webp)}.pt-home .pt-bottom .merchantcta{background-image:linear-gradient(90deg,#202422 48%,transparent 80%),url(assets/seller-art.webp)}.pt-home .pt-promo-banner button{background:white;color:#202422}.pt-home .pt-bottom h2{font-size:23px}.pt-home .pt-bottom p{font-size:14px}@media(max-width:760px){body header{grid-template-columns:minmax(110px,1fr) auto auto auto;gap:6px!important}#pt-header-search{grid-row:2;grid-column:1/-1}#pt-subnav{grid-row:3;overflow:visible;flex-wrap:wrap;font-size:12px;gap:2px}#pt-subnav summary,#pt-subnav>button{padding:5px}.pt-account-label{display:none}.pt-home .trust{grid-template-columns:repeat(2,1fr)}.pt-home .trust>div{padding:4px;border:0}.pt-home .pt-bottom{grid-template-columns:1fr}}
+
+/* Partora mobile dropdown fix */
+@media (max-width: 760px) {
+  #pt-subnav {
+    position: relative;
+    overflow: visible !important;
+  }
+
+  #pt-subnav details {
+    position: static !important;
+  }
+
+  #pt-subnav .pt-menu {
+    position: absolute !important;
+    left: 8px !important;
+    right: 8px !important;
+    top: calc(100% + 6px) !important;
+    width: auto !important;
+    max-width: none !important;
+    max-height: 50vh !important;
+    overflow-y: auto !important;
+    box-sizing: border-box;
+    z-index: 1000;
+  }
+
+  #pt-subnav details[open] summary {
+    background: #C2410C !important;
+    color: white !important;
+  }
+}
+
